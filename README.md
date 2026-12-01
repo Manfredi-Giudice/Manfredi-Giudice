@@ -14,6 +14,7 @@ I like building things that solve my own problems: learning tools, web apps, a R
 |---|---|---|
 | **[SQLPilot](https://sql-pilot.vercel.app)** | Learn SQL in the browser: a full reference plus an academy of guided exercises that run client-side. Italian & English. | React · TypeScript · Vite · Tailwind · AlaSQL |
 | **[Drone Pilot](https://github.com/Manfredi-Giudice/drone-pilot)** | Fly cheap Wi-Fi toy drones from a PC with live video and a game controller or keyboard. Protocols reverse-engineered from the original Android apps. | Python · RTSP/UDP video |
+| **[Minecraft Schematic Exporter](https://github.com/Manfredi-Giudice/minecraft-schematic-exporter)** | Blender extension that turns 3D models into Minecraft schematics (`.schem`) for WorldEdit and Litematica. | Python · Blender API |
 
 ---
 
